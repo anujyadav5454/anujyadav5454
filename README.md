@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Anuj Yadav
 
-<!--
-**anujyadav5454/anujyadav5454** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Undergraduate | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+🎓 Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently practicing Data Structures & Algorithms in C++
+
+🌐 Learning Web Development and Backend Development
+
+☁️ Exploring AWS and Cloud Computing
+
+🚀 Interested in Software Development, Problem Solving and Open Source.
+
+### 🛠️ Languages and Tools
+
+- **Languages:** C++, Python, HTML, CSS
+- **Currently Learning:** JavaScript, MongoDB
+- **Tools:** Git, GitHub, VS Code
+- **Cloud:** AWS (Learning)
+
+### 📚 Current Focus
+
+- Strengthening DSA and problem-solving.
+- Learning full-stack web development.
+- Building practical software projects.
+- Exploring AWS and cloud technologies.
+
+### 🔗 Connect With Me
+- LeetCode: https://leetcode.com/u/imanujyadav__/
+-GitHub: https://github.com/anujyadav5454
+---
+
+⭐ Always learning, building and improving!
