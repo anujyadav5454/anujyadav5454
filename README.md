@@ -48,12 +48,16 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ## 📊 GitHub Statistics
 ![GitHub Streak](https://streak-stats.demolab.com?user=anujyadav5454&theme=tokyonight&hide_border=true)
+
+
 ## 🏆 Coding Profiles
-<p align="left">
+
+<p align="center">
   <a href="https://leetcode.com/u/imanujyadav__/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://leetcard.jacoblin.cool/imanujyadav__?theme=dark&font=Baloo&ext=contest" alt="LeetCode Profile" />
   </a>
   <a href="https://codeforces.com/profile/imanujyadav__">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=imanujyadav__" alt="Codeforces Profile" />
   </a>
 </p>
+
