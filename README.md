@@ -56,6 +56,6 @@
   <a href="https://leetcode.com/u/imanujyadav__/">
     <img src="https://leetcard.jacoblin.cool/imanujyadav__?theme=dark&font=Baloo&ext=contest" alt="LeetCode Profile" />
   </a>
-![Codeforces Stats](https://codeforces-stats-vlx.vercel.app/api/card?username=imanujyadav__&theme=dark)
 </p>
 
+![Codeforces Stats](https://codeforces-stats-vlx.vercel.app/api/card?username=imanujyadav__&theme=dark)
