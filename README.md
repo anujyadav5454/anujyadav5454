@@ -13,23 +13,11 @@
 </p>
 
 ## 👨‍💻 About Me
-
-```cpp
-#include <string>
-#include <vector>
-using namespace std;
-
-struct AboutMe {
-    string name = "Anuj Yadav";
-    string role = "CSE Undergraduate";
-    string goal = "Software Engineer";
-
-    vector<string> focus     = {"DSA", "Full-Stack Web", "Backend"};
-    vector<string> learning  = {"JavaScript", "MongoDB", "AWS"};
-    vector<string> interests = {"Problem Solving", "Open Source"};
-};
-```
-
+- 🎓 Computer Science Engineering undergraduate
+- 🎯 Aiming to be a Software Engineer
+- 💻 Focused on DSA, full-stack web and backend development
+- 🌱 Learning JavaScript, MongoDB and AWS
+- 🤝 Interested in problem solving and open source
 ## 🛠️ Tech Stack
 
 <table align="center">
