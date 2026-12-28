@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-```cpp
+
 struct AnujYadav {
     string role           = "CSE Undergraduate";
     string goal           = "Software Engineer";
@@ -22,7 +22,7 @@ struct AnujYadav {
     vector<string> learning = {"JavaScript", "MongoDB", "AWS"};
     vector<string> interests = {"Problem Solving", "Open Source"};
 };
-```
+
 
 ## 🛠️ Tech Stack
 
@@ -56,16 +56,29 @@ struct AnujYadav {
   <img src="https://streak-stats.demolab.com?user=anujyadav5454&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## 🏆 Coding Profiles
+## ⚡ Problem Solving & Competitive Programming
+
+<table align="center">
+  <tr>
+    <td align="center" width="200">
+      <a href="https://leetcode.com/u/imanujyadav__/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="48" height="48" alt="LeetCode" /></a><br><br>
+      <a href="https://leetcode.com/u/imanujyadav__/"><b>LeetCode</b></a><br><br>
+      @imanujyadav__<br><br>
+      <a href="https://leetcode.com/u/imanujyadav__/">View LeetCode →</a>
+    </td>
+    <td align="center" width="200">
+      <a href="https://codeforces.com/profile/imanujyadav__"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="48" height="48" alt="Codeforces" /></a><br><br>
+      <a href="https://codeforces.com/profile/imanujyadav__"><b>Codeforces</b></a><br><br>
+      @imanujyadav__<br><br>
+      <a href="https://codeforces.com/profile/imanujyadav__">View Codeforces →</a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://leetcode.com/u/imanujyadav__/">
-    <img src="https://leetcard.jacoblin.cool/imanujyadav__?theme=dark&font=Baloo&ext=contest" alt="LeetCode stats" />
+    <img src="https://leetcard.jacoblin.cool/imanujyadav__?theme=nord&font=Fira%20Code&ext=heatmap" width="700" alt="LeetCode stats and heatmap" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=imanujyadav__&theme=dark" alt="Codeforces stats" />
 </p>
 
 <p align="center">
