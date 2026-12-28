@@ -4,13 +4,15 @@
 
 🎓 Computer Science Engineering Student
 
-💻 Currently practicing Data Structures & Algorithms in C++
+💻 Practicing Data Structures & Algorithms in C++
 
 🌐 Learning Web Development and Backend Development
 
 ☁️ Exploring AWS and Cloud Computing
 
 🚀 Interested in Software Development, Problem Solving and Open Source.
+
+---
 
 ### 🛠️ Languages and Tools
 
@@ -27,8 +29,10 @@
 - Exploring AWS and cloud technologies.
 
 ### 🔗 Connect With Me
-- LeetCode: https://leetcode.com/u/imanujyadav__/
--GitHub: https://github.com/anujyadav5454
+
+- [GitHub](https://github.com/imanujyadav__)
+- [LeetCode](https://leetcode.com/u/imanujyadav__/)
+
 ---
 
 ⭐ Always learning, building and improving!
