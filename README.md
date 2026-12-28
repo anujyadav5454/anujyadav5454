@@ -13,11 +13,17 @@
 </p>
 
 ## 👨‍💻 About Me
-struct AnujYadav {
-    string role           = "CSE Undergraduate";
-    string goal           = "Software Engineer";
-    vector<string> focus    = {"DSA", "Full-Stack Web", "Backend"};
-    vector<string> learning = {"JavaScript", "MongoDB", "AWS"};
+#include <string>
+#include <vector>
+using namespace std;
+
+struct AboutMe {
+    string name = "Anuj Yadav";
+    string role = "CSE Undergraduate";
+    string goal = "Software Engineer";
+
+    vector<string> focus     = {"DSA", "Full-Stack Web", "Backend"};
+    vector<string> learning  = {"JavaScript", "MongoDB", "AWS"};
     vector<string> interests = {"Problem Solving", "Open Source"};
 };
 ## 🛠️ Tech Stack
