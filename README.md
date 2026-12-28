@@ -13,8 +13,6 @@
 </p>
 
 ## 👨‍💻 About Me
-
-
 struct AnujYadav {
     string role           = "CSE Undergraduate";
     string goal           = "Software Engineer";
@@ -22,8 +20,6 @@ struct AnujYadav {
     vector<string> learning = {"JavaScript", "MongoDB", "AWS"};
     vector<string> interests = {"Problem Solving", "Open Source"};
 };
-
-
 ## 🛠️ Tech Stack
 
 <table align="center">
