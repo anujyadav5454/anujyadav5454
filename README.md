@@ -13,6 +13,8 @@
 </p>
 
 ## 👨‍💻 About Me
+
+```cpp
 #include <string>
 #include <vector>
 using namespace std;
@@ -26,6 +28,8 @@ struct AboutMe {
     vector<string> learning  = {"JavaScript", "MongoDB", "AWS"};
     vector<string> interests = {"Problem Solving", "Open Source"};
 };
+```
+
 ## 🛠️ Tech Stack
 
 <table align="center">
