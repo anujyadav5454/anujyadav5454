@@ -1,65 +1,75 @@
-<h1 align="center">Hi 👋, I'm Anuj Yadav</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=220&section=header&text=Anuj%20Yadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Undergraduate%20%7C%20Aspiring%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Anuj Yadav, CSE Undergraduate and Aspiring Software Engineer" />
+</p>
 
 <p align="center">
-  <b>CSE Undergraduate · Aspiring Software Engineer</b><br>
-  Solving problems in C++, building for the web and exploring the cloud.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+Welcome+to+my+profile;Solving+DSA+problems+in+C%2B%2B;Learning+full-stack+web+development;Exploring+AWS+and+the+cloud" alt="Typing animation" />
 </p>
 
 <p align="center">
   <a href="https://github.com/anujyadav5454"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/imanujyadav__/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <img src="https://komarev.com/ghpvc/?username=anujyadav5454&style=for-the-badge&color=3d59a1&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
----
+## 👨‍💻 About Me
 
-## 🚀 About Me
-
-- 🎓 Studying Computer Science Engineering
-- 💻 Strengthening DSA and problem-solving in C++
-- 🌐 Learning full-stack web development, with a focus on the backend
-- ☁️ Exploring AWS and cloud computing
-- 🛠️ Building practical software projects
-- 🤝 Interested in open source
+```cpp
+struct AnujYadav {
+    string role           = "CSE Undergraduate";
+    string goal           = "Software Engineer";
+    vector<string> focus    = {"DSA", "Full-Stack Web", "Backend"};
+    vector<string> learning = {"JavaScript", "MongoDB", "AWS"};
+    vector<string> interests = {"Problem Solving", "Open Source"};
+};
+```
 
 ## 🛠️ Tech Stack
 
-**Languages & Web**
+<table align="center">
+  <tr>
+    <td align="center"><b>Languages & Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp,python,html,css" alt="C++, Python, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Currently Learning</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,mongodb,aws" alt="JavaScript, MongoDB, AWS" /></td>
+  </tr>
+</table>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-
-**Currently Learning**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anujyadav5454&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anujyadav5454&theme=tokyonight" alt="Profile summary" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anujyadav5454&theme=tokyonight" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anujyadav5454&theme=tokyonight" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anujyadav5454&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## 🏆 Coding Profiles
 
 <p align="center">
   <a href="https://leetcode.com/u/imanujyadav__/">
-    <img src="https://leetcard.jacoblin.cool/imanujyadav__?theme=dark&font=Baloo&ext=contest" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/imanujyadav__?theme=dark&font=Baloo&ext=contest" alt="LeetCode stats" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=imanujyadav__&theme=dark" alt="Codeforces Stats" />
+  <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=imanujyadav__&theme=dark" alt="Codeforces stats" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3d59a1,100:1a1b27&height=120&section=footer" width="100%" alt="" />
+</p>
 
-<p align="center">⭐ Always learning, building and improving!</p>
+<p align="center"><b>⭐ Always learning, building and improving!</b></p>
